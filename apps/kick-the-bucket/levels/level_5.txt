@@ -1,0 +1,46 @@
+
+// the crate under the bucket
+crate 0 -1
+
+// the left wall
+crate -3 -3
+crate -3 -2
+meanblock -3 -1
+meanblock -3 0
+meanblock -3 1
+crate -3 2
+crate -3 3
+
+// the right wall
+crate 3 -3
+crate 3 -2
+crate 3 -1
+crate 3 0
+crate 3 1
+crate 3 2
+crate 3 3
+
+// the bottom wall
+crate -2 -3
+crate -1 -3
+crate 0 -3
+crate 1 -3
+crate 2 -3
+
+// the top wall
+crate -2 3
+crate -1 3
+meanblock 0 3
+crate 1 3
+crate 2 3
+// part that juts out of top wall
+crate -1 2
+crate 1 2
+crate -1 1
+crate 1 1
+
+saveplate 0 2 ducky
+
+ducky 0 -2
+ducky 2 2
+ducky -2 2

@@ -1,0 +1,38 @@
+// the crate under the bucket
+crate 0 -1
+
+// the left wall
+crate -3 -3
+crate -3 -2
+crate -3 -1
+crate -3 0
+crate -3 1
+crate -3 2
+crate -3 3
+
+// the right wall
+crate 3 -3
+crate 3 -2
+crate 3 -1
+crate 3 0
+crate 3 1
+crate 3 2
+crate 3 3
+
+// the bottom wall
+crate -2 -3
+crate -1 -3
+crate 0 -3
+crate 1 -3
+crate 2 -3
+
+// the top wall
+crate -2 3
+crate -1 3
+crate 0 3
+crate 1 3
+crate 2 3
+
+saveplate -2 2 ducky
+
+ducky -2 0

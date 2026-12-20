@@ -1,0 +1,44 @@
+// the crate under the bucket
+crate 0 -1
+
+// the left wall
+crate -3 -3
+crate -3 -2
+crate -3 -1
+crate -3 0
+crate -3 1
+crate -3 3
+
+// the right wall
+crate 3 -3
+crate 3 -1
+crate 3 0
+crate 3 1
+crate 3 2
+crate 3 3
+
+// the bottom wall
+crate -2 -3
+crate -1 -3
+crate 0 -3
+crate 1 -3
+crate 2 -3
+
+// the top wall
+crate -2 3
+crate -1 3
+crate 0 3
+crate 1 3
+
+saveplate -3 2 ducky
+saveplate 2 3 ladybug
+saveplate 3 -2 guitar
+
+ducky -2 0
+ducky 1 0
+ducky 1 2
+ladybug 2 0
+ladybug 2 1
+guitar 0 -2
+guitar -1.6 -2
+guitar -.5 2

@@ -1,0 +1,42 @@
+// the crate under the bucket
+crate -4 -1
+crate -3 -1
+crate -2 -1
+crate -1 -1
+crate 0 -1
+crate 1 -1
+crate 2 -1
+crate 3 -1
+
+gum -3 2
+ducky -1 1
+crate 0 5
+gum 0 4
+
+guitar 1.6 3
+
+saveplate 1 0 guitar
+
+saveplate -3 4 ducky
+
+crate -4 0
+crate -4 1
+crate -4 2
+crate -4 3
+crate -4 4
+crate -4 5
+
+crate 3 0
+crate 3 1
+meanblock 3 2
+meanblock 3 3
+meanblock 3 4
+crate 3 5
+
+meanblock -3 5
+meanblock -2 5
+meanblock -1 5
+meanblock 1 5
+meanblock 2 5
+
+
